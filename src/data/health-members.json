@@ -1,0 +1,82 @@
+{
+  "members": [
+    {
+      "username": "sitthinon",
+      "firstName": "ศิทธินนท์",
+      "lastName": "ตัวอย่าง",
+      "birthDate": "1993-05-12",
+      "age": 32,
+      "emergencyContacts": [
+        {
+          "name": "คุณแม่",
+          "phone": "+66-8Y-YYY-YYYY"
+        },
+        {
+          "name": "คุณพ่อ",
+          "phone": "+66-8Z-ZZZ-ZZZZ"
+        },
+        {
+          "name": "เพื่อนสนิท",
+          "phone": "+66-8X-XXX-XXXX"
+        }
+      ],
+      "avatarUrl": "/avatar-sitthinon.png",
+      "health": {
+        "chronicDiseases": ["หอบหืด", "ภูมิแพ้"],
+        "coverage": "สิทธิ์บัตรทอง (30 บาทรักษาทุกโรค)",
+        "hospital": "โรงพยาบาลศูนย์ตัวอย่าง",
+        "bloodType": "A+",
+        "medications": [
+          {
+            "name": "พาราเซตามอล",
+            "dosage": "500mg",
+            "frequency": "วันละ 2 ครั้ง หลังอาหาร เช้า เย็น"
+          },
+          {
+            "name": "ยาแก้แพ้",
+            "dosage": "10mg",
+            "frequency": "วันละ 1 ครั้ง ก่อนนอน"
+          }
+        ]
+      }
+    },
+    {
+      "username": "mother",
+      "firstName": "คุณแม่",
+      "lastName": "ตัวอย่าง",
+      "birthDate": "1965-09-01",
+      "age": 60,
+      "emergencyContacts": [
+        {
+          "name": "คุณพ่อ",
+          "phone": "+66-8Z-ZZZ-ZZZZ"
+        },
+        {
+          "name": "ลูกชาย",
+          "phone": "+66-8X-XXX-XXXX"
+        }
+      ],
+      "avatarUrl": "/avatar-mother.png",
+      "health": {
+        "chronicDiseases": ["เบาหวาน", "ความดันโลหิตสูง"],
+        "coverage": "ประกันสังคม",
+        "hospital": "โรงพยาบาลประกันสังคมตัวอย่าง",
+        "bloodType": "O+",
+        "medications": [
+          {
+            "name": "ยาเบาหวาน",
+            "dosage": "5mg",
+            "frequency": "วันละ 1 ครั้ง ก่อนอาหารเช้า"
+          },
+          {
+            "name": "ยาความดัน",
+            "dosage": "10mg",
+            "frequency": "วันละ 1 ครั้ง หลังอาหารเช้า"
+          }
+        ]
+      }
+    }
+  ]
+}
+
+

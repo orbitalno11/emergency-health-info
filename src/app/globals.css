@@ -1,13 +1,12 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #0b1120;
+  --foreground: #e5e7eb;
+  --card-bg: #020617;
+  --card-border: #1f2937;
+  --accent: #22c55e;
+  --accent-soft: rgba(34, 197, 94, 0.15);
+  --danger: #f97373;
+  --muted: #9ca3af;
 }
 
 html,
@@ -35,8 +34,299 @@ a {
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
+html {
+  color-scheme: dark;
+}
+
+.app-body {
+  min-height: 100vh;
+}
+
+.health-page {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.health-container {
+  width: 100%;
+  max-width: 720px;
+}
+
+.health-header {
+  margin-bottom: 1.5rem;
+}
+
+.health-header h1 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+}
+
+.health-header-subtitle {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.profile-card {
+  background: radial-gradient(circle at top left, #0f172a, #020617);
+  border-radius: 1.25rem;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 18px 60px rgba(15, 23, 42, 0.8);
+}
+
+.profile-main {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.profile-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 2px solid rgba(34, 197, 94, 0.6);
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.18);
+  flex-shrink: 0;
+}
+
+.profile-info h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.profile-info dl {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr);
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.info-row dt {
+  color: var(--muted);
+}
+
+.info-row dd a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.emergency-contacts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.emergency-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.contact-name {
+  color: var(--muted);
+  min-width: fit-content;
+}
+
+.contact-phone {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.profile-hint {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.inline-code {
+  font-family: monospace;
+  font-size: 0.82rem;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.35rem;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(31, 41, 55, 0.85);
+}
+
+.health-section {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(55, 65, 81, 0.8);
+  background: radial-gradient(circle at top left, #020617, #020617);
+}
+
+.health-section-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.health-section-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.25rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #0b1120;
+  box-shadow: 0 10px 30px rgba(34, 197, 94, 0.5);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.08s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+  box-shadow: 0 14px 40px rgba(34, 197, 94, 0.6);
+}
+
+.primary-button:active {
+  transform: translateY(0);
+  box-shadow: 0 8px 24px rgba(34, 197, 94, 0.45);
+}
+
+.primary-button:disabled {
+  opacity: 0.65;
+  cursor: default;
+  box-shadow: none;
+  transform: none;
+}
+
+.pin-form {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.pin-label {
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.pin-input {
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(75, 85, 99, 0.9);
+  background: rgba(15, 23, 42, 0.85);
+  color: var(--foreground);
+  font-size: 0.95rem;
+}
+
+.pin-input:focus {
+  outline: 2px solid rgba(34, 197, 94, 0.7);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+.error-text {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--danger);
+}
+
+.health-details {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(55, 65, 81, 0.7);
+  display: grid;
+  gap: 0.9rem;
+}
+
+.health-item h3 {
+  font-size: 0.98rem;
+  margin-bottom: 0.25rem;
+}
+
+.health-item p,
+.health-item ul {
+  font-size: 0.95rem;
+}
+
+.health-item ul {
+  padding-left: 1.1rem;
+}
+
+.health-item li {
+  list-style: disc;
+}
+
+.medications-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.medication-item {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(55, 65, 81, 0.5);
+}
+
+.medication-name {
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.medication-name strong {
+  color: var(--accent);
+}
+
+.medication-frequency {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .health-page {
+    padding-inline: 0.75rem;
+  }
+
+  .profile-card {
+    padding: 1.1rem 1rem;
+  }
+
+  .profile-main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .info-row {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 2fr);
+  }
+
+  .health-section {
+    padding-inline: 1.1rem;
   }
 }
+
